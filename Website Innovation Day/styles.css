@@ -1,0 +1,31 @@
+body {
+
+background-image: url('garden.jpg'); /* Assume a garden image */
+background-size: cover;
+color: #2E8B57; /* Sea green */
+font-family: Arial, sans-serif;
+}
+
+header {
+
+text-align: center;
+color: white; /* For contrast */
+background-color: rgba(0, 100, 0, 0.5); /* Semi-transparent green */
+}
+
+button {
+
+background-color: #3CB371; /* Medium sea green */
+color: white;
+padding: 10px 20px;
+margin: 10px;
+border: none;
+cursor: pointer;
+}
+
+#content {
+
+margin: 20px;
+padding: 20px;
+background-color: rgba(255, 255, 255, 0.8); /* White with transparency */
+}
